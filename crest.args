@@ -1,0 +1,9 @@
+-Xms48m
+-Xmx256m
+-XX:+UseSerialGC
+-XX:ActiveProcessorCount=2
+-Dcrest.desktop=true
+-Dcrest.local-dir=.local
+-jar
+bank/target/bank-1.0.0.jar
+--spring.profiles.active=local
